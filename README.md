@@ -113,6 +113,15 @@ Then authorize the connection when Cursor prompts you.
 | `unhide_comment` | Unhide a previously hidden comment, making it visible to everyone again |
 | `update_post` | Update an existing post's message content |
 
+## Control What Your AI Can Do
+
+You decide what AI agents can do with each connected account:
+
+- **Turn individual actions on or off** for every connected account, so agents only see the actions you allow.
+- **Connect as Read-only or Read & Write.** A read-only connection can only enable read actions.
+- **Destructive actions stay off by default.** Actions such as deletes are disabled until an admin enables them.
+- **Team access per account.** Restricted team members only use the accounts they are granted, with the read actions enabled on them.
+
 ## Usage Examples
 
 ### Page Performance
@@ -180,6 +189,12 @@ Then authorize the connection when Cursor prompts you.
 - **OAuth 2.0** - Secure authentication
 - **Granular permissions** - Control read vs write access
 - **Page admin required** - Proper permissions
+
+## Ready-Made Skills and Prompts
+
+- [Facebook Page Performance Dashboard](https://insightfulpipe.com/marketing-prompts-library/facebook-pages-facebook-page-performance-dashboard)
+- [Facebook Content Engagement Analysis](https://insightfulpipe.com/marketing-prompts-library/facebook-pages-facebook-content-engagement-analysis)
+- [Facebook Video Reels Performance Analysis](https://insightfulpipe.com/marketing-prompts-library/facebook-pages-facebook-video-reels-performance-analysis)
 
 ## Explore More MCP Servers by Insightful Pipe
 
